@@ -1,5 +1,4 @@
- Basic Styling */
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -159,8 +158,6 @@ footer {
     text-align: center;
     padding: 20px;
 }
-
-/*  Responsive Design */
 @media (max-width: 600px) {
 
     main {
@@ -176,4 +173,4 @@ footer {
         padding: 15px;
     }
 
-}
+} */
