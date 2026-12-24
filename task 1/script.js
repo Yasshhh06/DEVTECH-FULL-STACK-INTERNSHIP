@@ -106,13 +106,13 @@
 // season.push("Rainy"); 
 // console.log(season);
 
-// season.pop();
+// colors.pop();
 // console.log(season);
 
-// season.unshift("Autumn");
+// colors.unshift("Autumn");
 // console.log(season);
 
-// season.shift();
+// colors.shift();
 // console.log(season);
 
 // let message = "Frontend is my forte";
@@ -122,9 +122,3 @@
 // console.log(message.toLowerCase());
 // console.log(message.includes("end"));
 // console.log(message.slice(0, 15));
-
-    for (let index = 0; index < array.length; index++)
-    {
-        const element = array[index];
-        console.log(element);
-    }
