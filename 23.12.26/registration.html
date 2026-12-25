@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Registration</title>
+    <link rel="help" href="html-reference.html">
+</head>
+<body>
+
+<header>
+    <h1>Student Registration</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="internship.html">Internships</a>
+        <a href="registration.html">Registration</a>
+        <a href="student-dashboard.html">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="html-reference.html">HTML Reference</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Student Registration Form</h2>
+
+        <form action="#" method="post" enctype="multipart/form-data" autocomplete="on">
+
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label for="name">Name:</label>
+                    <input type="text" id="name"name="name"required><br><br>
+
+                <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required><br><br>
+
+                <label for="email">Email:</label>
+                    <input type="email"id="email"name="email" required><br><br>
+
+                <label for="Age">Age:</label>
+                    <input type="number" id="age"name="age"><br><br>
+
+                <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone"><br><br>
+
+                <label for="url">Portfolio:</label>
+                    <input type="url" id="url"name="url"><br><br>
+
+                <label for="search">Search:</label>
+                    <input type="search" id="search"name="search"><br><br>
+
+                <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob"name="dob"><br><br>
+
+                <label for="time">Time:</label>
+                    <input type="time"id="time" name="time"><br><br>
+
+                <labe for="interview">Interview:</label>
+                    <input type="datetime-local" id="interview"name="interview"><br><br>
+
+                <label for="month">Joining Month:</label>
+                    <input type="month" id="month"name="month"><br><br>
+
+                <label for="week">Week:</label>
+                    <input type="week" id="week"name="week"><br><br>
+
+                <label for="resume">Resume:</label>
+                    <input type="file" id="resume"name="resume"><br><br>
+
+                <label for="skill">Skill Level:</label>
+                    <input type="range" id="skill"name="skill" min="1" max="10"><br><br>
+
+                <label for="color">Favourite Colour:</label>
+                    <input type="color" id="color" name="color"><br><br>
+
+                <label for="terms">
+                    <input type="checkbox" id="terms"name="terms" required>
+                    I accept the terms.
+                </label><br><br>
+
+                <p>Mode:</p>
+                <label><input type="radio" name="mode" value="online"> Online</label>
+                <label><input type="radio" name="mode" value="offline"> Offline</label><br><br>
+
+                <label>Domain:</label>
+                <select name="domain">
+                    <optgroup label="Development">
+                        <option>Full Stack Development</option>
+                        <option>Java Development</option>
+                    </optgroup>
+                    <optgroup label="Other">
+                        <option>Data Analytics</option>
+                        <option>Embedded Systems</option>
+                    </optgroup>
+                </select><br><br>
+
+                <label>College:</label>
+                    <input list="colleges" name="college">
+
+                <datalist id="colleges">
+                    <option value="Ajeenkya DY Patil School of Engineering">
+                    <option value="Other">
+                </datalist><br><br>
+
+                <label>Why do you want to join?</label><br>
+                <textarea name="reason" rows="3" cols="30"></textarea><br><br>
+
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+                <button type="button">Click Here</button>
+
+            </fieldset>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <hr>
+    <p>DevTech IT Solution</p>
+</footer>
+
+</body>
+</html>
